@@ -1,0 +1,1 @@
+-- q2_money_losers: see README.md

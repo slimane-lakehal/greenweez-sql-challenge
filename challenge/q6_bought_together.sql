@@ -1,0 +1,1 @@
+-- q6_bought_together: see README.md

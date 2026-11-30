@@ -1,0 +1,88 @@
+{
+  "q1_monthly_kpis": {
+    "columns": [
+      "month",
+      "nb_orders",
+      "nb_products",
+      "turnover",
+      "average_basket"
+    ],
+    "nb_rows": 6,
+    "fingerprint": "140a439acb69f795d9e0a22e127ec3d96d4955d8570d2100152c634ccdbf0b13"
+  },
+  "q2_money_losers": {
+    "columns": [
+      "product_id",
+      "qty",
+      "turnover",
+      "margin",
+      "margin_rate"
+    ],
+    "nb_rows": 10,
+    "fingerprint": "d56f0bff8b68edb45aeac23e24a703acba782f9cdf7a5cc3acce71372c9955d2"
+  },
+  "q3_basket_size": {
+    "columns": [
+      "basket_size",
+      "nb_orders",
+      "average_basket",
+      "average_operational_margin",
+      "pct_loss_orders"
+    ],
+    "nb_rows": 5,
+    "fingerprint": "0489e168bc82e2225e60aa777d4d70d59a4bbf3a71f293f082409a7ef190caf9"
+  },
+  "q4_tracking_audit": {
+    "columns": [
+      "status",
+      "nb_orders",
+      "sales_turnover",
+      "web_turnover"
+    ],
+    "nb_rows": 4,
+    "fingerprint": "fdde1257f7d2d69ddafad3112fa6329b319fd7f51dfd1d1b49137a0be08e9673"
+  },
+  "q5_channel_performance": {
+    "columns": [
+      "channel_grouping",
+      "nb_sessions",
+      "nb_orders",
+      "conversion_rate",
+      "turnover_per_1000_sessions",
+      "margin_per_1000_sessions"
+    ],
+    "nb_rows": 7,
+    "fingerprint": "c05f69e253329315fc87ebc70db75cd2abedbb7f9ea4a5959ada0090ea6beaca"
+  },
+  "q6_bought_together": {
+    "columns": [
+      "product_a",
+      "product_b",
+      "orders_together"
+    ],
+    "nb_rows": 10,
+    "fingerprint": "08a308b1eb7c1bfaea84169eb658b778fc615a2ea4288811f618cb760fc63b74"
+  },
+  "q7_lift": {
+    "columns": [
+      "product_a",
+      "product_b",
+      "orders_together",
+      "orders_a",
+      "orders_b",
+      "lift"
+    ],
+    "nb_rows": 10,
+    "fingerprint": "5933155fef679b69cb200dbcddec8421b3cac989d9a9b80392a2aa93bd2eb304"
+  },
+  "q8_monthly_champions": {
+    "columns": [
+      "month",
+      "product_id",
+      "margin",
+      "pct_of_month_margin"
+    ],
+    "nb_rows": 6,
+    "fingerprint": "0cf4ef9b69bb3705f258485fbb39f20647811b7523a4a1faf3ef4ae60b1f79c3"
+  }
+}

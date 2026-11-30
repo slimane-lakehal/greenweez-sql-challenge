@@ -1,0 +1,1 @@
+-- q8_monthly_champions: see README.md
